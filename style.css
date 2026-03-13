@@ -1,0 +1,195 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    background-color: beige;
+    margin: 150px;
+    margin-top: 20px;
+
+
+}
+
+
+header {
+    background-color: blue;
+    color: white;
+    text-align: left;
+    padding: 20px 10px;
+    margin-bottom: 20px;
+}
+
+header p {
+    background-color: blue;
+    color: white;
+    text-align: right;
+    padding: 20px 10px;
+}
+
+h1 {
+    background-color: blue;
+    text-align: center;
+    color: white;
+}
+
+img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+header nav {
+    background-color: blue;
+    color: white;
+}
+
+.navPossition{
+    display: block;
+    justify-content: end;
+    justify-self: end;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+header a:hover {
+    text-decoration: underline;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: right;
+}
+
+header nav li {
+    margin: 15px;
+}
+
+.propos {
+    padding: 50px;
+
+    margin-bottom: 20px;
+    background-color: hsl(160, 56%, 85%);
+    flex: 3;
+    box-shadow: 0 2px 5px rgb(0, 0, 0, 0.1);
+    background-color: white;
+}
+
+.propos h2 {
+    text-align: center;
+}
+
+.propos img {
+    width: 100px;
+    height: auto;
+}
+
+.competences {
+    flex: 3;
+    color: aqua;
+    padding-bottom: 30px;
+}
+
+.competences h2{
+    text-align: center;
+}
+
+.skill-bar {
+    display: flex;
+    align-items: center;
+    font-size: 0.7em;
+    margin-bottom: 5px;
+}
+
+.bar {
+    flex-grow: 1;
+    height: 25px;
+    background: #fffdfd;
+    margin: 0 10px;
+    position: relative;
+}
+
+.fill1 {
+    height: 100%;
+    background: #c00202;
+    position: absolute;
+}
+
+.fill2{
+     height: 100%;
+    background: #3905f7;
+    position: absolute;
+}
+
+.fill3{
+     height: 100%;
+    background: #03f10f;
+    position: absolute;
+}
+
+.contact {
+    flex: 3;
+    box-shadow: 0 2px 5px rgb(0, 0, 0, 0.1);
+    background-color: white;
+    margin-top: 50px;
+}
+
+.contact article {
+    text-align: center;
+}
+
+.contact aside {
+    text-align: center;
+}
+
+.button{
+  
+    padding: 10px 20px;
+    background-color: blue;
+    color: white;
+   border: none;
+    border-radius: 5px;
+    cursor: pointer;
+      
+}
+
+.buttonPosition{
+    display: flex;
+    justify-content: right;
+    margin-top: 20px;
+    margin-right: 475px;
+}
+
+.input{
+    font-size: 25px;
+}
+
+
+footer {
+    background-color: blue;
+    color: white;
+    text-align: center;
+    margin-top: 40px;
+    padding: 20px;
+}
+
+.niveauPosition{
+    text-align: right;
+    color: white;
+    font-size: 15px;
+}
+
+.projet_grid{
+    display: flex;
+    flex-direction: row;
+    padding-left: 225px;
+}
